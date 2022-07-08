@@ -1,7 +1,7 @@
 <div>
 <img src="https://github.com/SII-Public-Research/localisationTechniques/blob/488a46e4823769b2459a7d85c9be8e5ffdd392c2/images/logos/logoLabEmbarqueBlc.png?raw=true"
 alt = "logo"
-style="float: right; margin-right: 10px"
+style="position: absolute; top: -20px; right: 0px"
 width= 150
 height= 150/>
 </div>
@@ -30,5 +30,4 @@ In a more global descritpion, our team aims at studying the usability of emergin
 
 ## [Round Trip Time](Localisation_techniques/Round_Trip_Time/Round_Trip_Time.md)
 ## [Time of Arrival](Localisation_techniques/Time_Of_Arrival/Time_Of_Arrival.md)
-
 ## [Angle of Arrival](Localisation_techniques/Angle_Of_Arrival/Angle_of_Arrival.md)
