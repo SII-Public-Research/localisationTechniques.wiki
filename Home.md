@@ -1,9 +1,15 @@
+<img src="https://github.com/SII-Public-Research/localisationTechniques/blob/488a46e4823769b2459a7d85c9be8e5ffdd392c2/images/logos/logoLabEmbarqueBlc.png?raw=true"
+alt = "logo"
+style="float: right; margin-right: 10px"
+width= 150
+height= 150/>
 Welcome to the localisationTechniques wiki! 
 - [Localisation techniques](#localisation-techniques)
   - [Round Trip Time](#round-trip-time)
   - [Time of Arrival](#time-of-arrival)
 
 # Introduction
+
 
 This wiki is created by **SII** and aim to store a comprehensive document to develop and compare the localisation techniques that can be used with **Ultra-Wide Band IoT protocol**. 
 
