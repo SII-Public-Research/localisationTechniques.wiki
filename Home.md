@@ -1,9 +1,8 @@
 <div>
-<img src="https://github.com/SII-Public-Research/localisationTechniques/blob/488a46e4823769b2459a7d85c9be8e5ffdd392c2/images/logos/logoLabEmbarqueBlc.png?raw=true"
+<img src="https://github.com/SII-Public-Research/localisationTechniques/blob/488a46e4823769b2459a7d85c9be8e5ffdd392c2/images/logos/logoSIIResearch.png?raw=true"
 alt = "logo"
-style="position: absolute; top: -20px; right: 0px"
-width= 150
-height= 150/>
+width= 30%
+style="float: right; margin-right: -20px; margin-top: -20px"/>
 </div>
 
 Welcome to SII wiki! 
