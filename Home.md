@@ -1,9 +1,10 @@
-<div>
-<img src="https://github.com/SII-Public-Research/localisationTechniques/blob/488a46e4823769b2459a7d85c9be8e5ffdd392c2/images/logos/logoSIIResearch.png?raw=true"
+
+<img align="right" 
+src="https://github.com/SII-Public-Research/localisationTechniques/blob/488a46e4823769b2459a7d85c9be8e5ffdd392c2/images/logos/logoSIIResearch.png?raw=true"
 alt = "logo"
-width= 30%
-style="float: right; margin-right: -20px; margin-top: -20px"/>
-</div>
+width= 30%>
+
+
 
 Welcome to SII wiki! 
 - [Localisation techniques](#localisation-techniques)
@@ -31,3 +32,4 @@ In a more global descritpion, our team aims at studying the usability of emergin
 ## [Round Trip Time](Localisation_techniques/Round_Trip_Time/Round_Trip_Time.md)
 ## [Time of Arrival](Localisation_techniques/Time_Of_Arrival/Time_Of_Arrival.md)
 ## [Angle of Arrival](Localisation_techniques/Angle_Of_Arrival/Angle_of_Arrival.md)
+

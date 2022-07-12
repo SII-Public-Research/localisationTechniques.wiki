@@ -22,7 +22,7 @@ Other techniques are possible and do not necessarily require several sensors. Th
 
 Localization **by proximity** is the last classical localization methods. The principle is to have fixed beacons emitting a weak signal. If the signal is received, then we know that the object is approximately close to this beacon. The flaw comes from the method itself: to improve the accuracy, the signal strength must be lowered, and therefore the beacon environment must be denser. 
 
-<<p align="center">
+<p align="center">
 <img src="https://github.com/SII-Public-Research/localisationTechniques/blob/4fee810e402ff0b2e941f65db358b224ba038154/images/techniques/techniquesBeacon.png?raw=true"
 alt = "Trilateration_Triangulation"/>
 </p>
