@@ -6,8 +6,9 @@ En connaissant les temps de traitement, il est donc possible de determiner les t
 
 Nous avons traité les 2 méthodes principales du Round Trip Time (RTT) :
 
-- [Simple Sided]()
-- [Double Sided]()
+- [Round trip time](#round-trip-time)
+- [Simple Sided](#simple-sided)
+- [Double Sided](#double-sided)
 
 # Simple Sided
 
