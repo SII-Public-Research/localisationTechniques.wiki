@@ -1,4 +1,3 @@
-# Protocoles
 Le round trip time est basé sur le principe du time of flight.
 Le but de ce protocol est de faire un échange de message entre les deux modules comunicants.
 En connaissant les temps de traitement, il est donc possible de determiner les temps de vol des échanges.
@@ -7,7 +6,8 @@ Nous avons traité les 2 méthodes principales du Round Trip Time (RTT) avant de
 - [Protocoles](#protocoles)
   - [Simple Sided](#simple-sided)
   - [Double Sided](#double-sided)
-- [Tests](#tests)
+- [Application](#application)
+# Protocoles
 
 ## Simple Sided
 
@@ -41,11 +41,8 @@ Le principe mis en place ici est identique au simple sided, et on ajoute un mess
 Ici c'est le module **B** qui possède les informations necessaires au calcul de la distance :
 **(Round A * Round B - Reply A * Reply B) / (Round A + Round B + Reply A + Reply B)**
 
-# Tests
- simple avec les courbes, la clock qui bouge, les sauts de clock
- double stable sans tout ces problèmes, meilleurs mesures ?
-  filtres ?... on fait ici les algo, pas les capteurs /!\
-
+# Application
+ 
 Lors de nos tests, les relevés de mesures ont montré la que la téorie etait correcte : lors du bouclage de l'horloge, en Simple Sided, le decalage repart à 0 et recommence a grandir petit. Ce décalage d'horloge peu aussi bien etre positif que negatif selon quel module compte plus vite.
 
 <p align="center">
